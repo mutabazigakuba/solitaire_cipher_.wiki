@@ -10,7 +10,7 @@ The Keyframe algorithm uses a deck of cards. <br>
 
 1. Remove special characters and numbers from a given message <br>
 e.g **Coding** **is** **fun!**, remove "!".
-2. Capitalize and group message in fives and if the last group does not add up to five letters, add x's. <br>
+2. Capitalize and group message in fives and if the last group does not add up to five letters, add X's. <br>
 e.g **CODIN** **GISFU** **NXXXX**.
 3. Convert message into numbers. `A=1,B=2...Z=26`
 4. Get the generated key and also convert it into numbers
